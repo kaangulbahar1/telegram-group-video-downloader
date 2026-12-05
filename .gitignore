@@ -1,0 +1,8 @@
+# Your Telegram login and API keys. Never commit these.
+config.json
+*.session
+*.session-journal
+
+.venv/
+__pycache__/
+*.part
